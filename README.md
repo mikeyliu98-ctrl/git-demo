@@ -2,7 +2,7 @@
 
 Question: how have staple-food prices changed?
 
-Reference year: 2027.
+Reference year: 2024 pwease.
 
 Coverage: January to December 2024.
 
